@@ -1,0 +1,11 @@
+﻿streamlit
+chromadb
+openai
+pypdf
+python-dotenv
+python-docx
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+langchain-core
+tokenizers<1.0
