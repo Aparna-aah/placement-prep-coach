@@ -1,0 +1,1 @@
+A primary key uniquely identifies each row. A foreign key links one table to another. Normalization reduces repeated data.
